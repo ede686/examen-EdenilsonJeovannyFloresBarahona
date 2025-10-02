@@ -1,0 +1,19 @@
+fun main() {
+    val names = arrayOf("Ana", "Luis", "Carlos", "Marta", "Jose")
+
+    val notes: Array<Double?> = arrayOfNulls(5)
+
+    notes[0] = 8.5
+    notes[1] = 7.0
+    notes[2] = 9.2
+    notes[3] = 6.8
+    notes[4] = 7.5
+
+    for (i in notes.indices) {
+        println("${names[i]} tiene nota: ${notes[i]}")
+    }
+
+    val promedio = notes.filterNotNull().average()
+
+    println("El promedio de las notas es: $promedio")
+}
