@@ -1,0 +1,14 @@
+fun main (){
+    
+    val miListaMutbaleVacia: MutableList<Int> =mutableListOf()
+    for (i in 1..100) {
+        if (i % 2 == 0) { // Verifica si el número es par
+            miListaMutbaleVacia.add(i)
+        }
+    }
+
+    println("La lista contiene ${miListaMutbaleVacia.size} elementos: $miListaMutbaleVacia")
+
+    val numero = 3
+    println("La lista contiene el número $numero? = ${numero in miListaMutbaleVacia}")
+}
